@@ -1,1 +1,1 @@
-Die Datei "SoNIA.htm" aus den Projekt-Verzeichniss öffnen
+Die Datei "SoNIA.htm" aus den Projekt-Verzeichniss im belibigen Webbrowser öffnen. 
